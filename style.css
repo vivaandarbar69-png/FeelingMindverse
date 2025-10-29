@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #333;
+}
+
+.mic-wrapper {
+  margin-top: 20px;
+}
+
+.mic {
+  background: #007bff;
+  color: #fff;
+  font-size: 40px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #007bff;
+}
+
+.mic:hover {
+  background: #0056b3;
+}
+
+/* Glowing animation while listening */
+.mic.listening {
+  animation: glow 1s infinite alternate;
+  background: #00ff88;
+  box-shadow: 0 0 20px #00ff88, 0 0 40px #00ff88;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+  }
+  to {
+    box-shadow: 0 0 30px #00ff88, 0 0 60px #00ff88;
+  }
+}
+
+#micStatus {
+  font-size: 14px;
+  color: #444;
+}
+
+#output {
+  margin-top: 25px;
+}
+
+#mood {
+  font-size: 22px;
+  color: #222;
+}
+
+#message {
+  color: #555;
+}
